@@ -1,0 +1,32 @@
+name: flitfold
+description: An offline 3D puzzle about clearing paths on a floating cube.
+publish_to: none
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audioplayers: ^6.5.1
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Lilita
+      fonts:
+        - asset: assets/fonts/LilitaOne.ttf
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito.ttf
+  assets:
+    - assets/audio/
+    - assets/fonts/LilitaOne-OFL.txt
+    - assets/fonts/Nunito-OFL.txt

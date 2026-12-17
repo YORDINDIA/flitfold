@@ -1,0 +1,5 @@
+{
+  "name": "flitfold-release",
+  "private": true,
+  "scripts": { "publish:doctor": "node tool/doctor.mjs" }
+}
